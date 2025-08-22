@@ -1,0 +1,2 @@
+2025-08-23T00:15:27.555727800 | Temp: 50°C | Smoke: 40 | Result: ? Environment Safe.
+2025-08-23T00:15:40.403812 | Temp: 80°C | Smoke: 110 | Result: ? Fire Detected! Active Alarm & Sprinklers.
